@@ -1,26 +1,22 @@
 # Mannotec
 
-Produtos de IA simples para pequenos negócios e profissionais, em português, gratuitos para começar.
+Produtos de IA para pequenos negócios e profissionais — ferramentas simples, gratuitas para começar, feitas em português.
 
-Dez ferramentas, uma por problema real: currículos, respostas a clientes, cortes de vídeo, cardápios, estudo, orçamentos, anúncios, propostas, viagens e avaliações. Cada uma nasce pequena, é testada com utilizadores reais e só cresce se der sinal.
+## Produtos ao vivo (testa já)
 
-| Produto | Área | O que faz |
+| Produto | Para quem | Testar |
 |---|---|---|
-| [Currículo Afiado](https://github.com/mannotec/curriculo-afiado) | Carreira | Colas a descrição da vaga e o teu currículo |
-| [Resposta na Mão](https://github.com/mannotec/resposta-na-mao) | Lojas | O cliente pergunta no WhatsApp ou Instagram |
-| [Vira Corte](https://github.com/mannotec/vira-corte) | Criadores | Um vídeo longo vira cortes verticais prontos para Shorts/Reels/TikTok, com legenda e gancho |
-| [Cardápio Mágico](https://github.com/mannotec/cardapio-magico) | Restaurantes | Foto do cardápio em papel vira página de pedidos com QR code para a mesa |
-| [Tutor de Bolso](https://github.com/mannotec/tutor-de-bolso) | Estudos | Foto da dúvida ou do exercício |
-| [Orçamento Falado](https://github.com/mannotec/orcamento-falado) | Autônomos | Falas o serviço uma vez |
-| [Anúncio Pronto](https://github.com/mannotec/anuncio-pronto) | Loja on-line | Foto do produto vira título, descrição e palavras-chave prontos para publicar |
-| [Proposta Redonda](https://github.com/mannotec/proposta-redonda) | Freelancers | Anotações soltas da conversa com o cliente viram proposta comercial pronta a enviar |
-| [Roteiro Esperto](https://github.com/mannotec/roteiro-esperto) | Viagem | A viagem inteira organizada dia a dia, dentro do orçamento definido |
-| [Radar de Avaliações](https://github.com/mannotec/radar-de-avaliacoes) | Negócio local | Cada avaliação no Google ganha uma resposta cuidada, no tom do negócio, revista pelo dono |
+| Currículo Afiado | Quem procura emprego | [mannotec.github.io/curriculo-afiado](https://mannotec.github.io/curriculo-afiado/) |
+| Anúncio Pronto | Quem vende online | [mannotec.github.io/anuncio-pronto](https://mannotec.github.io/anuncio-pronto/) |
+| Proposta Redonda | Freelancers | [mannotec.github.io/proposta-redonda](https://mannotec.github.io/proposta-redonda/) |
+| Orçamento Falado | Autônomos e ofícios | [mannotec.github.io/orcamento-falado](https://mannotec.github.io/orcamento-falado/) |
+| Resposta na Mão | Lojas | [mannotec.github.io/resposta-na-mao](https://mannotec.github.io/resposta-na-mao/) |
+| Radar de Avaliações | Negócios locais | [mannotec.github.io/radar-de-avaliacoes](https://mannotec.github.io/radar-de-avaliacoes/) |
+| Tutor de Bolso | Estudantes | [mannotec.github.io/tutor-de-bolso](https://mannotec.github.io/tutor-de-bolso/) |
+| Cardápio Mágico | Restaurantes | [mannotec.github.io/cardapio-magico](https://mannotec.github.io/cardapio-magico/) |
+| Roteiro Esperto | Viajantes | [mannotec.github.io/roteiro-esperto](https://mannotec.github.io/roteiro-esperto/) |
+| Vira Corte | Criadores | [mannotec.github.io/vira-corte](https://mannotec.github.io/vira-corte/) |
 
-## Estado
+Cada produto é uma app web instalável no telemóvel (PWA), funciona com os teus dados no teu aparelho e permite importar/exportar os teus ficheiros.
 
-Em construção, um MVP de cada vez. Sem números inventados: clientes, receita e resultados entram aqui quando existirem.
-
-## Contacto
-
-nascimentodeoliveirawellison@gmail.com
+Contacto: nascimentodeoliveirawellison@gmail.com
